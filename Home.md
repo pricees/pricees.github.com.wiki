@@ -10,6 +10,14 @@ Fundamentals
 -[What happens when you type google.com into your browser and press enter?](https://github.com/alex/what-happens-when)  
 -[Memory](https://en.wikipedia.org/wiki/Computer_memory)
 
+-How do compiled languages work
+-How do interpreted languages work
+-How do these interpreters work under the hood
+ - Java / JVM
+ - Ruby
+ - Go
+ - Javascript / V8
+
 Woody's gamertag made a decent video about this.http://www.youtube.com/watch?v=6oeryb3wJZQ&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=11 http://www.youtube.com/watch?v=NlrS2YiBfPM&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=6
 
 
