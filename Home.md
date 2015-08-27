@@ -1,18 +1,18 @@
 Welcome to the pricees.github.com wiki!
 
 Fundamentals  
--CPUs
+- CPUs
   - How do CPUs work
   - How do Multicore processes work
--[Why are we still using CPUs not GPUS?](http://superuser.com/questions/308771/why-are-we-still-using-cpus-instead-of-gpus)
--[How hard drives work](http://computer.howstuffworks.com/hard-disk.htm)  
--[How do databases work](http://coding-geek.com/how-databases-work/)  
--[What happens when you type google.com into your browser and press enter?](https://github.com/alex/what-happens-when)  
--[Memory](https://en.wikipedia.org/wiki/Computer_memory)
+- [Why are we still using CPUs not GPUS?](http://superuser.com/questions/308771/why-are-we-still-using-cpus-instead-of-gpus)
+- [How hard drives work](http://computer.howstuffworks.com/hard-disk.htm)  
+- [How do databases work](http://coding-geek.com/how-databases-work/)  
+- [What happens when you type google.com into your browser and press enter?](https://github.com/alex/what-happens-when)  
+- [Memory](https://en.wikipedia.org/wiki/Computer_memory)
 
--How do compiled languages work
--How do interpreted languages work
--How do these interpreters work under the hood
+- How do compiled languages work
+- How do interpreted languages work
+- How do these interpreters work under the hood
  - Java / JVM
  - Ruby
  - Go
