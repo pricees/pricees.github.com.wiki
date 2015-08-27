@@ -18,6 +18,11 @@ Fundamentals
  - Go
  - Javascript / V8
 
+- How do hypervisors work
+- How does docker/containers work
+- How does AWS/EC2 work?
+- How does the internet work?
+
 Woody's gamertag made a decent video about this.http://www.youtube.com/watch?v=6oeryb3wJZQ&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=11 http://www.youtube.com/watch?v=NlrS2YiBfPM&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=6
 
 
