@@ -1,9 +1,14 @@
 Welcome to the pricees.github.com wiki!
 
 Fundamentals  
+-CPUs
+  - How do CPUs work
+  - How do Multicore processes work
+-[Why are we still using CPUs not GPUS?](http://superuser.com/questions/308771/why-are-we-still-using-cpus-instead-of-gpus)
 -[How hard drives work](http://computer.howstuffworks.com/hard-disk.htm)  
 -[How do databases work](http://coding-geek.com/how-databases-work/)  
--["What happens when you type google.com into your browser and press enter?"](https://github.com/alex/what-happens-when)  
+-[What happens when you type google.com into your browser and press enter?](https://github.com/alex/what-happens-when)  
+- H
 
 
 Woody's gamertag made a decent video about this.http://www.youtube.com/watch?v=6oeryb3wJZQ&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=11 http://www.youtube.com/watch?v=NlrS2YiBfPM&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=6
