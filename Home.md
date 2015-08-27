@@ -9,7 +9,7 @@ Fundamentals
 -[How do databases work](http://coding-geek.com/how-databases-work/)  
 -[What happens when you type google.com into your browser and press enter?](https://github.com/alex/what-happens-when)  
 - H
-
+- [Memory](https://en.wikipedia.org/wiki/Computer_memory)
 
 Woody's gamertag made a decent video about this.http://www.youtube.com/watch?v=6oeryb3wJZQ&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=11 http://www.youtube.com/watch?v=NlrS2YiBfPM&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=6
 
