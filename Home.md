@@ -1,6 +1,18 @@
 Welcome to the pricees.github.com wiki!
 
-Fundamentals
+Fundamentals  
 -[How hard drives work](http://computer.howstuffworks.com/hard-disk.htm)  
 -[How do databases work](http://coding-geek.com/how-databases-work/)  
 -["What happens when you type google.com into your browser and press enter?"](https://github.com/alex/what-happens-when)  
+
+
+Woody's gamertag made a decent video about this.http://www.youtube.com/watch?v=6oeryb3wJZQ&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=11 http://www.youtube.com/watch?v=NlrS2YiBfPM&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=6
+
+
+Reading material:
+http://programmers.stackexchange.com/questions/81624/how-do-computers-work
+More:
+http://www.amazon.com/Code-Language-Computer-Hardware-Software/dp/0735611319
+http://www.lithoguru.com/scientist/lithobasics.html
+http://www.nidokidos.org/threads/37201-Intel-Shows-How-A-CPU-Is-Made-(-Text-Ver-)
+http://youtu.be/aCOyq4YzBtY
