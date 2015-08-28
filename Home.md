@@ -2,25 +2,28 @@ Welcome to the pricees.github.com wiki!
 
 Fundamentals  
 - CPUs
-  - How do CPUs work [video](https://www.youtube.com/watch?v=cNN_tTXABUA)
+  - [How do CPUs work](https://www.youtube.com/watch?v=cNN_tTXABUA)
   - [CPU Caches](https://en.wikipedia.org/wiki/CPU_cache)
   - [CPU vs GPU](https://www.youtube.com/watch?v=06vJOJXIDU4)
   - How do Multicore processes work
-- [Why are we still using CPUs not GPUS?](http://superuser.com/questions/308771/why-are-we-still-using-cpus-instead-of-gpus)
-- [How hard drives work](http://computer.howstuffworks.com/hard-disk.htm) [video]
+  - [Why are we still using CPUs not GPUS?](http://superuser.com/questions/308771/why-are-we-still-using-cpus-instead-of-gpus) 
+- Storage
+  - [How hard drives work](http://computer.howstuffworks.com/hard-disk.htm) [video]
 (https://www.youtube.com/watch?v=4iaxOUYalJU)
-- [How SSDs work](https://www.youtube.com/watch?v=cNN_tTXABUA)
-- [How do databases work](http://coding-geek.com/how-databases-work/)  
-- [What happens when you type google.com into your browser and press enter?](https://github.com/alex/what-happens-when)  
-- [Memory](https://en.wikipedia.org/wiki/Computer_memory)
+  - [How SSDs work](https://www.youtube.com/watch?v=cNN_tTXABUA)
 - Inputs
  - [How does a touch screen work](https://www.youtube.com/watch?v=FyCE2h_yjxI)
  - [How does a keyboard work](https://www.youtube.com/watch?v=hXWDec1a13I)
  - [How does a trackpad work](https://www.youtube.com/watch?v=x3B3bHt8ya8)
  - [How does USB work](https://www.youtube.com/watch?v=1rlwBz_1_1w)
+- Output
+  - [How LCD monitors work](https://www.youtube.com/watch?v=0B79dGR19Tg)
+  - [HDMI vs DVI vs other](https://www.youtube.com/watch?v=f38sotYHqtA)
  
-- [How LCD monitors work](https://www.youtube.com/watch?v=0B79dGR19Tg)
-- [HDMI vs DVI vs other](https://www.youtube.com/watch?v=f38sotYHqtA)
+
+- [How do databases work](http://coding-geek.com/how-databases-work/)  
+- [What happens when you type google.com into your browser and press enter?](https://github.com/alex/what-happens-when)  
+- [Memory](https://en.wikipedia.org/wiki/Computer_memory)
 - How do compiled languages work
 - How do interpreted languages work
 - How do these interpreters work under the hood
@@ -29,10 +32,10 @@ Fundamentals
  - Go
  - Javascript / V8
 
-- How do hypervisors work
-- How does docker/containers work
+- [How do Type 1 Hypervisors Work](https://www.youtube.com/watch?v=sVTw7sHpnRc)
+- [How does docker work](https://docs.docker.com/introduction/understanding-docker/)
 - How does AWS/EC2 work?
-- How does the internet work?
+- [How does the internet work?]
 
 Woody's gamertag made a decent video about this.http://www.youtube.com/watch?v=6oeryb3wJZQ&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=11 http://www.youtube.com/watch?v=NlrS2YiBfPM&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=6
 
