@@ -40,6 +40,7 @@ Fundamentals
 - [How do Type 1 Hypervisors Work](https://www.youtube.com/watch?v=sVTw7sHpnRc)
 - [How does docker work](https://docs.docker.com/introduction/understanding-docker/)
 - How does AWS/EC2 work?
+- [How does mesos work?](https://www.youtube.com/watch?v=YpmElyi94AA)
 - [How does the internet work?]
 
 Woody's gamertag made a decent video about this.
