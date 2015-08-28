@@ -16,7 +16,7 @@ Fundamentals
 - Inputs
  - [How does a touch screen work](https://www.youtube.com/watch?v=FyCE2h_yjxI)
  - [How does a keyboard work](https://www.youtube.com/watch?v=hXWDec1a13I)
- - [How does a trackpad work](
+ - [How does a trackpad work](https://www.youtube.com/watch?v=x3B3bHt8ya8)
 
 - How do compiled languages work
 - How do interpreted languages work
