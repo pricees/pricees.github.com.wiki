@@ -33,6 +33,10 @@ Fundamentals
  - Go
  - Javascript / V8
 
+- [How does the Linux kernel work?]
+- [Kernel mode, user mode, syscall](https://www.youtube.com/watch?v=FkIWDAtVIUM)
+- Linux syscalls [video 1](https://www.youtube.com/watch?v=xHu7qI1gDPA) [video 2](https://www.youtube.com/watch?v=2DrjQBL5FMU)
+
 - [How do Type 1 Hypervisors Work](https://www.youtube.com/watch?v=sVTw7sHpnRc)
 - [How does docker work](https://docs.docker.com/introduction/understanding-docker/)
 - How does AWS/EC2 work?
@@ -49,3 +53,5 @@ http://www.amazon.com/Code-Language-Computer-Hardware-Software/dp/0735611319
 http://www.lithoguru.com/scientist/lithobasics.html
 http://www.nidokidos.org/threads/37201-Intel-Shows-How-A-CPU-Is-Made-(-Text-Ver-)
 http://youtu.be/aCOyq4YzBtY
+
+check out codeschool.org
