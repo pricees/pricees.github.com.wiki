@@ -5,7 +5,8 @@ Fundamentals
   - [How do CPUs work](https://www.youtube.com/watch?v=cNN_tTXABUA)
   - [CPU Caches](https://en.wikipedia.org/wiki/CPU_cache)
   - [CPU vs GPU](https://www.youtube.com/watch?v=06vJOJXIDU4)
-  - [How do Multicore processes work](http://www.howtogeek.com/194756/cpu-basics-multiple-cpus-cores-and-hyper-threading-explained/)
+  - [How do Multicore processes work](http://www.howtogeek.com/194756/cpu-basics-multiple-cpus-cores-and-hyper-threading-explained/) [video](http://www.youtube.com/watch?v=6oeryb3wJZQ&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=11) 
+  - [hyper-threading](http://www.youtube.com/watch?v=NlrS2YiBfPM&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=6)
   - [Why are we still using CPUs not GPUS?](http://superuser.com/questions/308771/why-are-we-still-using-cpus-instead-of-gpus) 
 - Storage
   - [How hard drives work](http://computer.howstuffworks.com/hard-disk.htm) [video]
@@ -37,7 +38,8 @@ Fundamentals
 - How does AWS/EC2 work?
 - [How does the internet work?]
 
-Woody's gamertag made a decent video about this.http://www.youtube.com/watch?v=6oeryb3wJZQ&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=11 http://www.youtube.com/watch?v=NlrS2YiBfPM&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=6
+Woody's gamertag made a decent video about this.
+
 
 
 Reading material:
