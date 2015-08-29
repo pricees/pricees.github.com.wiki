@@ -25,6 +25,7 @@ Fundamentals
 - [How do databases work](http://coding-geek.com/how-databases-work/)  
   - [Prepared statements](http://patshaughnessy.net/2011/10/22/show-some-love-for-prepared-statements-in-rails-3-1) 
   - [Prepared statements...more](http://goo.gl/OhQtju)
+  - [How Postgresql Optimizes](http://momjian.us/main/writings/pgsql/optimizer.pdf)
 - [What happens when you type google.com into your browser and press enter?](https://github.com/alex/what-happens-when)  
 - [Memory](https://en.wikipedia.org/wiki/Computer_memory)
 - How do compiled languages work
