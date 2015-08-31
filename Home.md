@@ -41,8 +41,7 @@ Welcome to the pricees.github.com wiki!
  - Java / JVM
  - Ruby
  - Go
- - Javascript / V8 
-  - The [event loop video](https://www.youtube.com/watch?v=8aGhZQkoFbQ) and [text](http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/)
+ - Javascript's [event loop video](https://www.youtube.com/watch?v=8aGhZQkoFbQ) and [text](http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/)
 
 ## Profiling Code ##
 - [Ruby Code](http://stackoverflow.com/questions/4092641/profiling-ruby-code)
