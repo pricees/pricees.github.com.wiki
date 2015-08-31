@@ -75,7 +75,7 @@ Welcome to the pricees.github.com wiki!
 - [Why does a browser trust some certificates and not others?](https://www.globalsign.com/en/ssl-information-center/what-are-certification-authorities-trust-hierarchies/)
 - [What's a zero day attack?](https://en.wikipedia.org/wiki/Zero-day_(computing))
 - Where can I find [computer vulnerabilties?](https://cwe.mitre.org/about/faq.html)
-- [Whats XSRF?](https://www.acunetix.com/websitesecurity/csrf-attacks/)[Whats CSS?](http://www.acunetix.com/websitesecurity/cross-site-scripting/)
+- [Whats XSRF?](https://www.acunetix.com/websitesecurity/csrf-attacks/) [Whats CSS?](http://www.acunetix.com/websitesecurity/cross-site-scripting/)
 
 
 Reading material:
