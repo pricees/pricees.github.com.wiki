@@ -1,6 +1,6 @@
 Welcome to the pricees.github.com wiki!
 
-Fundamentals  
+## Basics ##
 - CPUs
   - [How do CPUs work](https://www.youtube.com/watch?v=cNN_tTXABUA)
   - [CPU Caches](https://en.wikipedia.org/wiki/CPU_cache)
@@ -13,9 +13,11 @@ Fundamentals
 (https://www.youtube.com/watch?v=4iaxOUYalJU)
   - [How SSDs work](https://www.youtube.com/watch?v=cNN_tTXABUA)
 - [Memory](https://en.wikipedia.org/wiki/Computer_memory)
+
 - [Resource Contention](https://en.wikipedia.org/wiki/Resource_contention)  [StackOverflow](http://stackoverflow.com/questions/868568/cpu-bound-and-i-o-bound)
 - [Lock, Mutex, Semaphore](http://stackoverflow.com/questions/2332765/lock-mutex-semaphore-whats-the-difference)
 
+## Basic I/O ##
 - Inputs
  - [How does a touch screen work](https://www.youtube.com/watch?v=FyCE2h_yjxI)
  - [How does a keyboard work](https://www.youtube.com/watch?v=hXWDec1a13I)
@@ -25,13 +27,14 @@ Fundamentals
   - [How LCD monitors work](https://www.youtube.com/watch?v=0B79dGR19Tg)
   - [HDMI vs DVI vs other](https://www.youtube.com/watch?v=f38sotYHqtA)
  
-
+## Databases ##
 - [How do databases work](http://coding-geek.com/how-databases-work/)  
   - [Prepared statements](http://patshaughnessy.net/2011/10/22/show-some-love-for-prepared-statements-in-rails-3-1) 
   - [Prepared statements...more](http://goo.gl/OhQtju)
   - [How Postgresql Optimizes](http://momjian.us/main/writings/pgsql/optimizer.pdf)
   - [Join Examples](http://www.sitepoint.com/understanding-sql-joins-mysql-database/)
-- [What happens when you type google.com into your browser and press enter?](https://github.com/alex/what-happens-when)  
+
+## Languages ##
 - How do compiled languages work
 - How do interpreted languages work
 - How do these interpreters work under the hood
@@ -40,15 +43,22 @@ Fundamentals
  - Go
  - Javascript / V8
 
+## OS and Kernel ##
 - [How does the Linux kernel work?]
 - [Kernel mode, user mode, syscall](https://www.youtube.com/watch?v=FkIWDAtVIUM)
 - Linux syscalls [video 1](https://www.youtube.com/watch?v=xHu7qI1gDPA) [video 2](https://www.youtube.com/watch?v=2DrjQBL5FMU)
 
+## Virtualization ##
 - [How do Type 1 Hypervisors Work](https://www.youtube.com/watch?v=sVTw7sHpnRc)
-- [How does docker work](https://docs.docker.com/introduction/understanding-docker/)
 - How does AWS/EC2 work?
 - [How does mesos work?](https://www.youtube.com/watch?v=YpmElyi94AA)
+
+## Containerization ##
+- [How does docker work](https://docs.docker.com/introduction/understanding-docker/)
+
+## Browser / WWW Basics ##
 - [How does the internet work?]
+- [What happens when you type google.com into your browser and press enter?](https://github.com/alex/what-happens-when)  
 
 
 ### Vulnerabilties ###
