@@ -12,6 +12,10 @@ Fundamentals
   - [How hard drives work](http://computer.howstuffworks.com/hard-disk.htm) [video]
 (https://www.youtube.com/watch?v=4iaxOUYalJU)
   - [How SSDs work](https://www.youtube.com/watch?v=cNN_tTXABUA)
+- [Memory](https://en.wikipedia.org/wiki/Computer_memory)
+- [Resource Contention](https://en.wikipedia.org/wiki/Resource_contention)  [StackOverflow](http://stackoverflow.com/questions/868568/cpu-bound-and-i-o-bound)
+- [Lock, Mutex, Semaphore](http://stackoverflow.com/questions/2332765/lock-mutex-semaphore-whats-the-difference)
+
 - Inputs
  - [How does a touch screen work](https://www.youtube.com/watch?v=FyCE2h_yjxI)
  - [How does a keyboard work](https://www.youtube.com/watch?v=hXWDec1a13I)
@@ -28,7 +32,6 @@ Fundamentals
   - [How Postgresql Optimizes](http://momjian.us/main/writings/pgsql/optimizer.pdf)
   - [Join Examples](http://www.sitepoint.com/understanding-sql-joins-mysql-database/)
 - [What happens when you type google.com into your browser and press enter?](https://github.com/alex/what-happens-when)  
-- [Memory](https://en.wikipedia.org/wiki/Computer_memory)
 - How do compiled languages work
 - How do interpreted languages work
 - How do these interpreters work under the hood
