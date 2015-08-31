@@ -76,7 +76,7 @@ Welcome to the pricees.github.com wiki!
 - [What's a zero day attack?](https://en.wikipedia.org/wiki/Zero-day_(computing))
 - Where can I find [computer vulnerabilties?](https://cwe.mitre.org/about/faq.html)
 - [What about that there Web Hacking Incident Database?](http://projects.webappsec.org/w/page/13246995/Web-Hacking-Incident-Database)
-- [Whats XSRF?](https://www.acunetix.com/websitesecurity/csrf-attacks/) [Whats CSS?](http://www.acunetix.com/websitesecurity/cross-site-scripting/)
+- [Whats CSRF/XSRF/Sea-SURF?](https://www.acunetix.com/websitesecurity/csrf-attacks/) [Whats XSS/CSS?](http://www.acunetix.com/websitesecurity/cross-site-scripting/)
 
 
 
