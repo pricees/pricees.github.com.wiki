@@ -53,9 +53,9 @@ Woody's gamertag made a decent video about this.
 - What is a [certificate authority](https://en.wikipedia.org/wiki/Certificate_authority)?
 - What is a man in the middle attack?
 - What is the chain of trust, the trust anchor, root authority?
-- (Why does a browser trust some certificates and not others?](https://www.globalsign.com/en/ssl-information-center/what-are-certification-authorities-trust-hierarchies/)
+- [Why does a browser trust some certificates and not others?](https://www.globalsign.com/en/ssl-information-center/what-are-certification-authorities-trust-hierarchies/)
 
-- What's a [zero day attack?](https://en.wikipedia.org/wiki/Zero-day_(computing)
+- [What's a zero day attack?](https://en.wikipedia.org/wiki/Zero-day_(computing))
 - Where can I find [computer vulnerabilties?](https://cwe.mitre.org/about/faq.html)
 
 Reading material:
