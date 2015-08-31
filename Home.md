@@ -13,7 +13,9 @@ Welcome to the pricees.github.com wiki!
 (https://www.youtube.com/watch?v=4iaxOUYalJU)
   - [How SSDs work](https://www.youtube.com/watch?v=cNN_tTXABUA)
 - [Memory](https://en.wikipedia.org/wiki/Computer_memory)
-
+  - Stack vs Free store? Where is this located? What does each do? What data does each hold?
+  - Where are local, global, instance, etc variables defined?
+  
 - [Resource Contention](https://en.wikipedia.org/wiki/Resource_contention)  [StackOverflow](http://stackoverflow.com/questions/868568/cpu-bound-and-i-o-bound)
 - [Lock, Mutex, Semaphore](http://stackoverflow.com/questions/2332765/lock-mutex-semaphore-whats-the-difference)
 
