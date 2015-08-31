@@ -47,8 +47,8 @@ Fundamentals
 - [How does mesos work?](https://www.youtube.com/watch?v=YpmElyi94AA)
 - [How does the internet work?]
 
-Woody's gamertag made a decent video about this.
 
+### Vulnerabilties ###
 - [Encryption Basics video](https://www.youtube.com/watch?v=ERp8420ucGs) [more](https://www.youtube.com/watch?v=HubAvQg6SPM)
 - What is a [certificate authority](https://en.wikipedia.org/wiki/Certificate_authority)?
 - [What is a man in the middle attack?](https://en.wikipedia.org/wiki/Man-in-the-middle_attack)
