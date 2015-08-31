@@ -43,6 +43,10 @@ Welcome to the pricees.github.com wiki!
  - Go
  - Javascript / V8
 
+## Profiling Code ##
+- [Ruby Code](http://stackoverflow.com/questions/4092641/profiling-ruby-code)
+- static vs dynamic code analysis
+
 ## OS and Kernel ##
 - [How does the Linux kernel work?]
 - [Kernel mode, user mode, syscall](https://www.youtube.com/watch?v=FkIWDAtVIUM)
