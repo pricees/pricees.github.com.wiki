@@ -85,3 +85,6 @@ http://www.nidokidos.org/threads/37201-Intel-Shows-How-A-CPU-Is-Made-(-Text-Ver-
 http://youtu.be/aCOyq4YzBtY
 
 check out codeschool.org
+
+## Agile / Working with Others ##
+- [Make the most of the daily standup](http://martinfowler.com/articles/itsNotJustStandingUp.html)
