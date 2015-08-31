@@ -51,7 +51,7 @@ Woody's gamertag made a decent video about this.
 
 - [Encryption Basics video](https://www.youtube.com/watch?v=ERp8420ucGs) [more](https://www.youtube.com/watch?v=HubAvQg6SPM)
 - What is a [certificate authority](https://en.wikipedia.org/wiki/Certificate_authority)?
-- What is a man in the middle attack?
+- [What is a man in the middle attack?](https://en.wikipedia.org/wiki/Man-in-the-middle_attack)
 - What is the chain of trust, the trust anchor, root authority?
 - [Why does a browser trust some certificates and not others?](https://www.globalsign.com/en/ssl-information-center/what-are-certification-authorities-trust-hierarchies/)
 - [What's a zero day attack?](https://en.wikipedia.org/wiki/Zero-day_(computing))
