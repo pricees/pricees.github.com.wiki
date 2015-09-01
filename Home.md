@@ -35,6 +35,10 @@ Welcome to the pricees.github.com wiki!
   - [How Postgresql Optimizes](http://momjian.us/main/writings/pgsql/optimizer.pdf)
   - [Join Examples](http://www.sitepoint.com/understanding-sql-joins-mysql-database/)
 
+## Streams ##
+
+- [Streaming 101](http://radar.oreilly.com/2015/08/the-world-beyond-batch-streaming-101.html)
+
 ## Languages ##
 - How do compiled languages work
 - How do interpreted languages work
