@@ -1,7 +1,10 @@
 Welcome to the pricees.github.com wiki!
 
 ## Basics ##
+- [How Computers Work](http://programmers.stackexchange.com/questions/81624/how-do-computers-work)
+
 - CPUs
+  - [How Intel Makes a CPU](http://www.nidokidos.org/threads/37201-Intel-Shows-How-A-CPU-Is-Made-(-Text-Ver-)) [video](http://youtu.be/aCOyq4YzBtY)
   - [How do CPUs work](https://www.youtube.com/watch?v=cNN_tTXABUA)
   - [CPU Caches](https://en.wikipedia.org/wiki/CPU_cache)
   - [CPU vs GPU](https://www.youtube.com/watch?v=06vJOJXIDU4)
@@ -81,8 +84,6 @@ Welcome to the pricees.github.com wiki!
 - [What about that there Web Hacking Incident Database?](http://projects.webappsec.org/w/page/13246995/Web-Hacking-Incident-Database)
 - [Whats CSRF/XSRF/Sea-SURF?](https://www.acunetix.com/websitesecurity/csrf-attacks/) [Whats XSS/CSS?](http://www.acunetix.com/websitesecurity/cross-site-scripting/)
 
-- [How Computers Work](http://programmers.stackexchange.com/questions/81624/how-do-computers-work)
-- [How Intel Makes a CPU](http://www.nidokidos.org/threads/37201-Intel-Shows-How-A-CPU-Is-Made-(-Text-Ver-)) [video](http://youtu.be/aCOyq4YzBtY)
 
 
 check out codeschool.org
