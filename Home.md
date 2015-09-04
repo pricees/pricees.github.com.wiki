@@ -6,7 +6,7 @@ Welcome to the pricees.github.com wiki!
 - CPUs
   - [How Intel Makes a CPU](http://www.nidokidos.org/threads/37201-Intel-Shows-How-A-CPU-Is-Made-(-Text-Ver-)) [video](http://youtu.be/aCOyq4YzBtY)
   - [How do CPUs work](https://www.youtube.com/watch?v=cNN_tTXABUA)
-  - [CPU Caches](https://en.wikipedia.org/wiki/CPU_cache)
+  - [CPU Caches](https://en.wikipedia.org/wiki/CPU_cache) [video](https://www.youtube.com/watch?v=YJFOVtEQqRE) 
   - [CPU vs GPU](https://www.youtube.com/watch?v=06vJOJXIDU4)
   - [How do Multicore processes work](http://www.howtogeek.com/194756/cpu-basics-multiple-cpus-cores-and-hyper-threading-explained/) [video](http://www.youtube.com/watch?v=6oeryb3wJZQ&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=11) 
   - [hyper-threading](http://www.youtube.com/watch?v=NlrS2YiBfPM&list=PL6III8-bCA8E_7ZqJRTaGbzM99NZtp0sP&index=6)
