@@ -48,7 +48,7 @@ Welcome to the pricees.github.com wiki!
 - How do these interpreters work under the hood
  - Java / JVM
  - Ruby
- - Go
+ - Go [Why Go?](http://talks.golang.org/2012/splash.article)
  - Javascript's [event loop video](https://www.youtube.com/watch?v=8aGhZQkoFbQ) and [text](http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/)
 
 ## Profiling Code ##
