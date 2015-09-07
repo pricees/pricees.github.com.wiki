@@ -67,6 +67,7 @@ Welcome to the pricees.github.com wiki!
 
 ## Containerization ##
 - [How does docker work](https://docs.docker.com/introduction/understanding-docker/)
+- [Docker vs Rocket](https://www.youtube.com/watch?v=YJKkjoLyw0g)
 
 ## Browser / WWW Basics ##
 - [How does the internet work?]
@@ -90,3 +91,4 @@ check out codeschool.org
 
 ## Agile / Working with Others ##
 - [Make the most of the daily standup](http://martinfowler.com/articles/itsNotJustStandingUp.html)
+- [System Use Case vs Business Use Case](http://stackoverflow.com/questions/1906783/system-use-case-vs-business-use-case)
