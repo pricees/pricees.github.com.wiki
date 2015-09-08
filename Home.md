@@ -92,3 +92,4 @@ check out codeschool.org
 ## Agile / Working with Others ##
 - [Make the most of the daily standup](http://martinfowler.com/articles/itsNotJustStandingUp.html)
 - [System Use Case vs Business Use Case](http://stackoverflow.com/questions/1906783/system-use-case-vs-business-use-case)
+- [Thoughtbot Playbook](https://playbook.thoughtbot.com/)
