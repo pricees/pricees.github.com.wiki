@@ -93,3 +93,4 @@ check out codeschool.org
 - [Make the most of the daily standup](http://martinfowler.com/articles/itsNotJustStandingUp.html)
 - [System Use Case vs Business Use Case](http://stackoverflow.com/questions/1906783/system-use-case-vs-business-use-case)
 - [Thoughtbot Playbook](https://playbook.thoughtbot.com/)
+- [Executive Summary of The Senior Software Engineer](http://pricees.github.io/2015/09/24/executive-summary-of-the-senior-software-engineer/)  ;; its long.
