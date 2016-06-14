@@ -68,6 +68,7 @@ Welcome to the pricees.github.com wiki!
 ## Containerization ##
 - [How does docker work](https://docs.docker.com/introduction/understanding-docker/)
 - [Docker vs Rocket](https://www.youtube.com/watch?v=YJKkjoLyw0g)
+- [Self-paced Docker training](https://training.docker.com/self-paced-training)
 
 ## Browser / WWW Basics ##
 - [How does the internet work?]
@@ -81,12 +82,13 @@ Welcome to the pricees.github.com wiki!
 - What is the chain of trust, the trust anchor, root authority?
 - [Why does a browser trust some certificates and not others?](https://www.globalsign.com/en/ssl-information-center/what-are-certification-authorities-trust-hierarchies/)
 - [What's a zero day attack?](https://en.wikipedia.org/wiki/Zero-day_(computing))
-- Where can I find [computer vulnerabilties?](https://cwe.mitre.org/about/faq.html)
+- Where can I find [computer vulnerabilities?](https://cwe.mitre.org/about/faq.html)
 - [What about that there Web Hacking Incident Database?](http://projects.webappsec.org/w/page/13246995/Web-Hacking-Incident-Database)
 - [Whats CSRF/XSRF/Sea-SURF?](https://www.acunetix.com/websitesecurity/csrf-attacks/) [Whats XSS/CSS?](http://www.acunetix.com/websitesecurity/cross-site-scripting/)
 
+## Linux
 
-
+[Linux-fu for free](https://linuxjourney.com/)
 check out codeschool.org
 
 ## Agile / Working with Others ##
